@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Box
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Notification
+  - 
+  - Ground
+  - Player
+  - Minimap
+  - NPC
+  - Furnitures
+  - Wall
+  - point
+  - FOG
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 1876502543
+    locked: 0
+  - name: Ground
+    uniqueID: 789465707
+    locked: 0
+  - name: wall
+    uniqueID: 3403773581
+    locked: 0
+  - name: test2
+    uniqueID: 3188197019
+    locked: 0
+  - name: test3
+    uniqueID: 3096926969
+    locked: 0
+  - name: test
+    uniqueID: 3272520833
+    locked: 0
+  - name: Walk in Front
+    uniqueID: 4150827047
+    locked: 0
+  - name: Collision
+    uniqueID: 1492250643
+    locked: 0
+  - name: Player
+    uniqueID: 3807159879
+    locked: 0
+  - name: Gate
+    uniqueID: 700986767
+    locked: 0
+  - name: NPC
+    uniqueID: 3862788759
+    locked: 0
+  - name: Walk Behind
+    uniqueID: 1881903349
+    locked: 0
+  - name: Decor
+    uniqueID: 636752061
+    locked: 0
+  - name: FOG Map
+    uniqueID: 3944608611
+    locked: 0
+  m_RenderingLayers:
+  - Default

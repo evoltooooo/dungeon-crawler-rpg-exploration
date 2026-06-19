@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a25d99ae8b644c4bb6df18291bf39a5, type: 3}
+  m_Name: CompanionData 7
+  m_EditorClassIdentifier: Assembly-CSharp::LostMemories.Combat.CompanionData
+  Name: Seraph
+  Description: Restorative memory who turns Magic damage into healing.
+  PortraitSprite: {fileID: 0}
+  CompanionType: 1
+  BaseMaxHp: 0
+  BaseMaxSp: 0
+  BaseAttack: 0
+  BaseDefense: 0
+  BaseSpeed: 0
+  WeaponName: Bloodlight Scepter
+  WeaponAttackBonus: 4
+  WeaponAccuracyBonus: 5
+  WeaponDamageMultiplier: 1.1
+  WeaponSprite: {fileID: 0}
+  SkillName: Soul Drain
+  SkillDescription: Magic strike that restores part of the damage as HP.
+  SkillPointCost: 2
+  UnlockFloor: 9
+  IsUnlockedByDefault: 0

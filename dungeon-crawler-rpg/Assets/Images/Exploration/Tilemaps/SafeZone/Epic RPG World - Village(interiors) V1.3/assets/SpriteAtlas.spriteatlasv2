@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!612988286 &1
+SpriteAtlasAsset:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  serializedVersion: 2
+  m_MasterAtlas: {fileID: 0}
+  m_ImporterData:
+    packables:
+    - {fileID: 2800000, guid: 01665bd0d975e6a42aea54672bc63793, type: 3}
+    - {fileID: 2800000, guid: e1d7bcc8760567442ae07af02618e531, type: 3}
+    - {fileID: 2800000, guid: 8ef27f53fbbdcd843a1abed83597fbd1, type: 3}
+    - {fileID: 2800000, guid: e4e07af30cb2287448b95f3163e23002, type: 3}
+    - {fileID: 2800000, guid: fc08b44e22e618d48839bd5814c0486d, type: 3}
+  m_IsVariant: 0
+  m_ScriptablePacker: {fileID: 0}

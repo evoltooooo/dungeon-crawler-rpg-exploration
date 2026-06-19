@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7d8b4a68c3f04bc4b97f85150fcb54aa, type: 3}
+  m_Name: PlayerData
+  m_EditorClassIdentifier: 
+  Level: 1
+  Experience: 0
+  NextExperience: 100
+  GrowthPoints: 0
+  Gold: 200
+  ClearedFloor: 0
+  MaxHp: 200
+  Attack: 30
+  Defense: 5
+  Speed: 10
+  Accuracy: 85
+  Evasion: 10
+  MaxSkillPoints: 3
+  MaxGauge: 1000
+  ActiveStance: 0
+  Loadout:
+  - 0
+  - 1
+  - 2
+  StarterBag:
+  - Name: Health Potion
+    Description: Heal 80 HP
+    Kind: 0
+    Value: 80
+    Price: 50
+    Quantity: 3
+    MaxQuantity: 5
+  - Name: Power Shard
+    Description: +25% ATK (3 turn)
+    Kind: 1
+    Value: 25
+    Price: 80
+    Quantity: 1
+    MaxQuantity: 3
+  - Name: Speed Crystal
+    Description: +5 SPD (3 turn)
+    Kind: 2
+    Value: 5
+    Price: 70
+    Quantity: 1
+    MaxQuantity: 3

@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 784d45704913fb445b0149a85fc1ced6, type: 3}
+  m_Name: Hi-Potion
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemID: hi_potion
+  itemName: Hi Potion
+  description: Restore 150 HP.
+  icon: {fileID: 731806605160617493, guid: 99761d41790b2e5418ecb069ac4edc45, type: 3}
+  itemType: 0
+  buyPrice: 200
+  sellPrice: 85
+  stackable: 1
+  maxStack: 999

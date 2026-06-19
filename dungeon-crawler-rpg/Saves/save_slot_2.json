@@ -1,0 +1,10 @@
+{
+    "sceneName": "SafeZone",
+    "playerCellX": 24,
+    "playerCellY": 8,
+    "facingX": 0.0,
+    "facingY": 1.0,
+    "currentHp": 200,
+    "currentTp": 20,
+    "saveTime": "17/06/2026 08:43"
+}
